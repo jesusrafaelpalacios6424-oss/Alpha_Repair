@@ -1,0 +1,377 @@
+/* ==========================================================================
+   ESTILOS BASE: INTERFAZ HACKER NEÓN
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #000000; /* Fondo negro puro */
+    color: #00ff66; /* Texto Verde Neón */
+    overflow-x: hidden;
+}
+
+/* ==========================================================================
+   PANTALLA DE CARGA 404 ERROR (Desvanecimiento automático)
+   ========================================================================== */
+#hacker-loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #000000;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    animation: fadeOutLoader 3.5s forwards ease-in-out;
+    pointer-events: none;
+}
+
+.error-text {
+    font-size: 5rem;
+    font-weight: bold;
+    color: #ff0033; /* Rojo Neón */
+    text-shadow: 0 0 10px #ff0033, 0 0 30px #ff0033;
+    letter-spacing: 5px;
+    animation: glitchPixel 1s infinite steps(4);
+}
+
+.loader-subtext {
+    font-size: 1.2rem;
+    color: #00ff66;
+    text-shadow: 0 0 8px #00ff66;
+    margin-top: 15px;
+}
+
+@keyframes glitchPixel {
+    0% { transform: translate(0) skew(0deg); text-shadow: 2px -2px #00f, -2px 2px #ff0033; }
+    20% { transform: translate(-3px, 2px) skew(-5deg); }
+    40% { transform: translate(3px, -1px) skew(5deg); }
+    60% { transform: translate(-1px, -2px) skew(0deg); text-shadow: -3px 2px #00f, 3px -2px #ff0033; }
+    80% { transform: translate(2px, 2px) skew(2deg); }
+    100% { transform: translate(0) skew(0deg); }
+}
+
+@keyframes fadeOutLoader {
+    0%, 75% { opacity: 1; visibility: visible; }
+    100% { opacity: 0; visibility: hidden; }
+}
+
+/* ==========================================================================
+   ESTILOS DE LA PÁGINA (HEADER Y CONTENEDORES)
+   ========================================================================== */
+header {
+    background-color: #0a0a0a;
+    border-bottom: 3px solid #00f0ff; /* Azul Neón */
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 240, 255, 0.3);
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #00ff66;
+    text-shadow: 0 0 10px #00ff66, 0 0 20px #00ff66;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #ffffff;
+    text-shadow: 0 0 5px #ffffff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #050505; 
+    border: 2px solid #00ff66; /* Contorno Verde Neón */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 25px rgba(0, 255, 102, 0.15);
+}
+
+.intro h2 {
+    color: #00f0ff; /* Azul Neón */
+    text-shadow: 0 0 10px #00f0ff;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.intro p {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* ==========================================================================
+   TARJETAS DE SERVICIOS (MARCOS ROJO NEÓN)
+   ========================================================================== */
+.examples-section h3 {
+    text-align: center;
+    color: #00f0ff;
+    text-shadow: 0 0 10px #00f0ff;
+    margin-bottom: 25px;
+}
+
+.grid-examples {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.example-card {
+    background: #0a0a0a;
+    border: 2px solid #ff0033; /* Rojo Neón */
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(255, 0, 51, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.example-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff0033; 
+}
+
+.example-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #00f0ff;
+    margin-bottom: 10px;
+}
+
+.example-card p {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.cyber-divider {
+    border: 0;
+    height: 2px;
+    background: #00f0ff;
+    margin: 40px 0;
+    box-shadow: 0 0 10px #00f0ff;
+}
+
+/* ==========================================================================
+   FORMULARIO CYBERPUNK
+   ========================================================================== */
+.form-section h3 {
+    color: #00f0ff;
+    text-shadow: 0 0 10px #00f0ff;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 15px;
+}
+
+td:first-child {
+    color: #00ff66;
+    text-shadow: 0 0 5px #00ff66;
+    font-weight: bold;
+    width: 30%;
+}
+
+input[type="text"], input[type="email"], input[type="tel"], input[type="date"], select, textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #000000;
+    border: 1px solid #00f0ff;
+    color: #00ff66;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 4px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #ff0033;
+    box-shadow: 0 0 10px #ff0033;
+}
+
+.help-link {
+    display: inline-block;
+    margin-top: 8px;
+    color: #ff0033;
+    text-shadow: 0 0 5px #ff0033;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-container {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.btn-submit {
+    background-color: transparent;
+    color: #00ff66;
+    border: 2px solid #00ff66;
+    padding: 15px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0, 255, 102, 0.4);
+    transition: all 0.3s ease;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.btn-submit:hover {
+    background-color: #00ff66;
+    color: #000000;
+    box-shadow: 0 0 25px #00ff66;
+}
+
+/* ==========================================================================
+   FOOTER Y ROBOT NOKIA
+   ========================================================================== */
+.footer-contact-section {
+    background-color: #050505;
+    border-top: 3px solid #ff0033;
+    color: #ffffff;
+    padding: 40px 50px;
+    margin-top: 50px;
+}
+
+.contact-grid {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.contact-col h4 {
+    color: #00f0ff;
+    text-shadow: 0 0 8px #00f0ff;
+    margin-bottom: 15px;
+}
+
+.contact-col ul {
+    list-style: none;
+}
+
+.contact-col ul li {
+    margin-bottom: 12px;
+}
+
+.copyright-bar {
+    text-align: center;
+    padding-top: 30px;
+    margin-top: 30px;
+    border-top: 1px solid #222222;
+    color: #666666;
+}
+
+/* ROBOT NOKIA */
+#nokia-container {
+    position: fixed;
+    bottom: 30px;
+    right: 40px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: floatEffect 4s ease-in-out infinite;
+}
+
+.nokia-bubble {
+    background: #0a0a0a;
+    border: 2px solid #00ff66;
+    border-radius: 16px;
+    padding: 12px 16px;
+    margin-bottom: 15px;
+    width: 220px;
+    box-shadow: 0 0 15px rgba(0, 255, 102, 0.3);
+    font-size: 13px;
+    color: #fff;
+    position: relative;
+    font-weight: bold;
+    text-align: center;
+}
+
+.nokia-bubble a {
+    color: #ff0033;
+    text-shadow: 0 0 5px #ff0033;
+}
+
+.nokia-character {
+    position: relative;
+    width: 70px;
+    height: 110px;
+}
+
+.nokia-body {
+    width: 100%;
+    height: 100%;
+    background-color: #111e2e; 
+    border: 3px solid #00ff66;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+}
+
+.nokia-screen {
+    width: 50px;
+    height: 38px;
+    background-color: #000000;
+    border: 2px solid #00f0ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nokia-face {
+    color: #00f0ff;
+    text-shadow: 0 0 5px #00f0ff;
+}
+
+.nokia-keyboard {
+    width: 46px;
+    height: 42px;
+    margin-top: 8px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+}
+
+.key { background: #00ff66; opacity: 0.7; }
+
+.nokia-arm {
+    position: absolute;
+    top: 45px;
+    font-size: 24px;
+    transition: all 0.5s;
+}
+.nokia-arm.left { left: -20px; transform: rotate(30deg); }
+.nokia-arm.right { right: -20px; transform: rotate(-30deg); }
+.nokia-arm.left.crossed { left: 5px; top: 52px; transform: rotate(-45deg); z-index: 2; }
+.nokia-arm.right.crossed { right: 5px; top: 52px; transform: rotate(45deg); z-index: 2; }
+
+@keyframes waveHand {
+    0%, 100% { transform: rotate(-30deg); }
+    50% { transform: rotate(-80deg) translateY(-5px); }
+}
+.nokia-arm.right.waving { animation: waveHand 0.5s ease-in-out infinite; right: -22px; top: 35px; }
+.nokia-legs { position: absolute; bottom: -18px; display: flex; gap: 12px; }
+@keyframes floatEffect { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soporte Técnico Profesional - Alpha Repair Rapha</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div id="hacker-loader">
+        <div class="error-text">404 ERROR</div>
+        <div class="loader-subtext">BYPASSING SECURITY SYSTEM...</div>
+    </div>
+
+    <header>
+        <h1>Alpha Repair Rapha</h1>
+        <p>Soluciones rápidas y garantizadas para tus dispositivos y cuentas</p>
+    </header>
+
+    <div class="container">
+        <section class="intro">
+            <h2>¿Tu tecnología te está dando problemas? ¡Nosotros lo solucionamos!</h2>
+            <p>En <strong>Alpha Repair Rapha</strong> nos dedicamos a devolverle la vida a tus herramientas de trabajo y entretenimiento. Agenda tu revisión en línea de forma segura con nuestro sistema automatizado.</p>
+        </section>
+
+        <section class="examples-section">
+            <h3>Especialistas en:</h3>
+            <div class="grid-examples">
+                <div class="example-card">
+                    <img src="telefono.jpg" alt="Teléfonos Android">
+                    <p>Teléfonos (Android)</p>
+                </div>
+                <div class="example-card">
+                    <img src="iphone.jpg" alt="iPhones">
+                    <p>iPhones</p>
+                </div>
+                <div class="example-card">
+                    <img src="laptop.jpg" alt="Laptops">
+                    <p>Laptops / Notebooks</p>
+                </div>
+                <div class="example-card">
+                    <img src="macbook.jpg" alt="Macs y MacBooks">
+                    <p>Macs / MacBooks</p>
+                </div>
+                <div class="example-card">
+                    <img src="icloud.jpg" alt="Cuentas e iCloud">
+                    <p>Cuentas / iCloud</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="cyber-divider">
+
+        <section class="form-section">
+            <h3>Agenda tu Cita de Revisión</h3>
+            <p style="text-align: center; color: #888; margin-bottom: 20px;">Ingresa la información requerida por el sistema:</p>
+            
+            <form id="formCita" onsubmit="enviarPorGmail(event)">
+                <table>
+                    <tr>
+                        <td><label for="nombre">Nombre Completo:</label></td>
+                        <td><input type="text" id="nombre" placeholder="Ej. Juan Pérez" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="telefono">Teléfono de Contacto:</label></td>
+                        <td><input type="tel" id="telefono" placeholder="Ej. +52 899 878 2195" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="correo">Correo Electrónico:</label></td>
+                        <td><input type="email" id="correo" placeholder="ejemplo@correo.com" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="dispositivo">Tipo de Dispositivo:</label></td>
+                        <td>
+                            <select id="dispositivo" required>
+                                <option value="">-- Selecciona una opción --</option>
+                                <option value="iPhone">iPhone</option>
+                                <option value="Telefono Android">Teléfono Android</option>
+                                <option value="Mac">Mac / MacBook</option>
+                                <option value="Laptop">Laptop (Windows/Linux)</option>
+                                <option value="Cuenta Google">Problema con Cuenta Google</option>
+                                <option value="iCloud">Problema con iCloud</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="modelo">Modelo Específico:</label></td>
+                        <td>
+                            <input type="text" id="modelo" placeholder="Ej. Samsung A16, iPhone 15 Pro" required>
+                            <a href="https://noteb.com/?content/home.php" target="_blank" class="help-link">¿No sabes qué dispositivo es? Haz clic aquí</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="falla">Descripción de la Falla:</label></td>
+                        <td><textarea id="falla" rows="3" placeholder="Detalles del problema..." required></textarea></td>
+                    </tr>
+                    <tr>
+                        <td><label for="fecha">Fecha de la Cita:</label></td>
+                        <td><input type="date" id="fecha" required onchange="actualizarHorarios()"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="hora">Hora de la Cita:</label></td>
+                        <td>
+                            <select id="hora" required>
+                                <option value="">-- Selecciona primero una fecha --</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td class="btn-container">
+                            <button type="submit" class="btn-submit">Registrar Cita de Revisión</button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </section>
+    </div>
+
+    <div id="nokia-container">
+        <div class="nokia-bubble" id="nokia-bubble">
+            ¡Hola! Bienvenido a Alpha Repair. 👋
+        </div>
+        
+        <div class="nokia-character">
+            <div class="nokia-body">
+                <div class="nokia-screen">
+                    <div class="nokia-face">[•_•]</div>
+                </div>
+                <div class="nokia-keyboard">
+                    <div class="key"></div><div class="key"></div><div class="key"></div>
+                    <div class="key"></div><div class="key"></div><div class="key"></div>
+                    <div class="key"></div><div class="key"></div><div class="key"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-contact-section">
+        <div class="contact-grid">
+            <div class="contact-col">
+                <h4>Contacto Alpha Repair</h4>
+                <ul>
+                    <li>📍 Calle Londres, Col. Cañada, Reynosa, Tamaulipas</li>
+                    <li>📱 WhatsApp: +52 899 236 1262</li>
+                    <li>📸 Instagram: @alpha.repair.rapha</li>
+                </ul>
+            </div>
+            
+            <div class="contact-col">
+                <h4>Horarios de Atención</h4>
+                <ul>
+                    <li>Lun - Sáb: 9:00 AM - 8:00 PM</li>
+                    <li>Dom: 10:00 AM - 4:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright-bar">
+            &copy; 2026 Alpha Repair Rapha. Proyecto de Innovación.
+        </div>
+    </footer>
+
+    <script>
+        // FUNCIÓN NUEVA PARA PROCESAR EL ENVÍO DIRECTO A TU GMAIL
+        function enviarPorGmail(event) {
+            event.preventDefault(); // Evita que la página se recargue
+            
+            // Recolectar los datos escritos en el formulario
+            const nombre = document.getElementById('nombre').value;
+            const telefono = document.getElementById('telefono').value;
+            const correoCliente = document.getElementById('correo').value;
+            const dispositivo = document.getElementById('dispositivo').value;
+            const modelo = document.getElementById('modelo').value;
+            const falla = document.getElementById('falla').value;
+            const fecha = document.getElementById('fecha').value;
+            const hora = document.getElementById('hora').value;
+
+            // Tu dirección de correo
+            const emailDestino = "jesusrafaelpalacios642@outlook.com";
+            
+            // Asunto del correo
+            const asunto = encodeURIComponent(`⚠️ Nueva Cita de Revisión - ${nombre}`);
+            
+            // Cuerpo del correo estructurado limpiamente
+            const cuerpo = encodeURIComponent(
+                `Detalles de la Cita Solicitada:\n` +
+                `-----------------------------------------\n` +
+                `👤 Cliente: ${nombre}\n` +
+                `📱 Teléfono: ${telefono}\n` +
+                `✉️ Correo: ${correoCliente}\n` +
+                `🛠️ Dispositivo: ${dispositivo}\n` +
+                `🏷️ Modelo: ${modelo}\n` +
+                `❌ Falla Reportada: ${falla}\n` +
+                `📅 Fecha de Cita: ${fecha}\n` +
+                `⏰ Hora de Cita: ${hora}\n` +
+                `-----------------------------------------`
+            );
+
+            // Abre la aplicación de correo del usuario con los datos prellenados
+            window.location.href = `mailto:${emailDestino}?subject=${asunto}&body=${cuerpo}`;
+        }
+
+        // Cambiar texto del globo después de 3 segundos
+        window.addEventListener('DOMContentLoaded', () => {
+            const bubble = document.getElementById('nokia-bubble');
+            setTimeout(() => {
+                bubble.innerHTML = '¿No sabes qué dispositivo tienes?<br><a href="https://noteb.com/?content/home.php" target="_blank">¡Haz clic aquí para saber!</a>';
+            }, 3000);
+        });
+
+        // LÓGICA PARA ARRASTRAR EL NOKIA EN PANTALLA
+        const nokia = document.getElementById('nokia-container');
+        let isDragging = false;
+        let offsetX, offsetY;
+
+        const startDrag = (e) => {
+            isDragging = true;
+            nokia.style.animation = 'none'; 
+            const clientX = e.clientX || e.touches[0].clientX;
+            const clientY = e.clientY || e.touches[0].clientY;
+            offsetX = clientX - nokia.getBoundingClientRect().left;
+            offsetY = clientY - nokia.getBoundingClientRect().top;
+            nokia.style.cursor = 'grabbing';
+        };
+
+        const doDrag = (e) => {
+            if (!isDragging) return;
+            e.preventDefault();
+            const clientX = e.clientX || (e.touches && e.touches[0].clientX);
+            const clientY = e.clientY || (e.touches && e.touches[0].clientY);
+            
+            let newX = clientX - offsetX;
+            let newY = clientY - offsetY;
+
+            newX = Math.max(10, Math.min(newX, window.innerWidth - nokia.offsetWidth - 10));
+            newY = Math.max(10, Math.min(newY, window.innerHeight - nokia.offsetHeight - 10));
+
+            nokia.style.left = `${newX}px`;
+            nokia.style.top = `${newY}px`;
+            nokia.style.bottom = 'auto';
+            nokia.style.right = 'auto';
+        };
+
+        const stopDrag = () => {
+            if (!isDragging) return;
+            isDragging = false;
+            nokia.style.cursor = 'grab';
+        };
+
+        nokia.addEventListener('mousedown', startDrag);
+        document.addEventListener('mousemove', doDrag);
+        document.addEventListener('mouseup', stopDrag);
+
+        nokia.addEventListener('touchstart', startDrag, { passive: false });
+        document.addEventListener('touchmove', doDrag, { passive: false });
+        document.addEventListener('touchend', stopDrag);
+
+        // Configuración del calendario dinámico
+        const hoy = new Date().toISOString().split('T')[0];
+        document.getElementById('fecha').setAttribute('min', hoy);
+
+        function actualizarHorarios() {
+            const fechaSeleccionada = document.getElementById('fecha').value;
+            const selectHora = document.getElementById('hora');
+            if (!fechaSeleccionada) return;
+
+            const fechaObjeto = new Date(fechaSeleccionada + 'T00:00:00');
+            const diaSemana = fechaObjeto.getDay();
+
+            selectHora.innerHTML = '<option value="">-- Selecciona una hora --</option>';
+            
+            let horaInicio = (diaSemana === 0) ? 10 : 9;  
+            let horaFin = (diaSemana === 0) ? 16 : 20;     
+
+            for (let h = horaInicio; h <= horaFin; h++) {
+                for (let m of ['00', '30']) {
+                    if (h === horaFin && m === '30') break;
+
+                    let periodo = h >= 12 ? 'PM' : 'AM';
+                    let horaVisual = h > 12 ? h - 12 : h;
+                    if (horaVisual === 0) horaVisual = 12;
+
+                    let option = document.createElement('option');
+                    option.value = `${horaVisual}:${m} ${periodo}`;
+                    option.textContent = `${horaVisual}:${m} ${periodo}`;
+                    selectHora.appendChild(option);
+                }
+            }
+        }
+    </script>
+</body>
+</html>
